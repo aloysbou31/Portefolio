@@ -61,37 +61,49 @@
 </ul>
 <h2>Articles et actualités</h2>
 
-<h3>1. Cyberattaques : la prochaine menace pourrait toucher les appareils de la maison</h3>
+<h3>1. Faille activement exploitée dans Cisco Secure Email Gateway</h3>
+<p><strong>Date :</strong> 10 décembre 2026 &nbsp;|&nbsp; <strong>Source :</strong> CERT-FR (alerte CERTFR-2026-ALE-022)</p>
+<p><strong>Résumé :</strong> Cisco a signalé le 9 décembre une vulnérabilité (CVE-2026-131530) dans sa passerelle de sécurité pour les e-mails, Secure Email Gateway. Elle concerne les appareils qui utilisent le filtre anti-spam dans une version antérieure à 3.13.3-118. Un attaquant peut exécuter du code à distance avec les droits root, sans avoir besoin de s'authentifier. Selon Cisco, la faille est déjà exploitée. Le CERT-FR conseille de chercher la trace « System Security » dans les journaux système et d'installer les correctifs de l'éditeur.</p>
+<p><strong>Intérêt pour mon BTS :</strong> un équipement de sécurité peut lui-même devenir une porte d'entrée. Lire les journaux (logs) pour détecter une compromission fait partie du travail d'un administrateur réseau.</p>
+<p><a href="https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/" target="_blank" rel="noopener" class="btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Lire l'alerte</a></p>
+
+<h3>2. Faille exploitée dans Fortinet FortiManager et FortiAnalyzer</h3>
+<p><strong>Date :</strong> 9 décembre 2026 &nbsp;|&nbsp; <strong>Source :</strong> CERT-FR (alerte CERTFR-2026-ALE-021)</p>
+<p><strong>Résumé :</strong> une vulnérabilité (CVE-2026-147577) touche FortiManager et FortiAnalyzer, les outils de Fortinet qui servent à gérer les pare-feux et à analyser leurs journaux. Un attaquant peut, sans authentification, exécuter du code à distance en envoyant des requêtes HTTP ou HTTPS piégées. Fortinet confirme que la faille est activement exploitée. En attendant le correctif, le CERT-FR recommande de désactiver l'interface d'administration ou de la limiter à des adresses IP de confiance, et de rechercher des indicateurs de compromission (adresses IP suspectes, fichier inhabituel).</p>
+<p><strong>Intérêt pour mon BTS :</strong> cette alerte montre une bonne pratique en SISR : ne jamais exposer l'interface d'administration d'un équipement réseau à tout Internet, mais la réserver à des adresses de confiance.</p>
+<p><a href="https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/" target="_blank" rel="noopener" class="btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Lire l'alerte</a></p>
+
+<h3>3. Cyberattaques : la prochaine menace pourrait toucher les appareils de la maison</h3>
 <p><strong>Date :</strong> 12 novembre 2026 &nbsp;|&nbsp; <strong>Source :</strong> Presse-citron</p>
 <p><strong>Résumé :</strong> en octobre, des attaques informatiques ont touché les systèmes de réfrigération de 700 supermarchés en France : les pirates ont piraté une interface de commande à distance pour faire monter la température des frigos. Selon le directeur de l'ENISA (l'agence européenne de cybersécurité), les prochaines cibles pourraient être des appareils connectés des foyers, comme les routeurs ou l'électroménager. Les équipements visés n'étaient plus mis à jour, et le CERT-FR a recommandé de déconnecter d'Internet les appareils en fin de vie (EOL). Des incidents similaires ont aussi été signalés en Belgique, au Luxembourg et en Suède.</p>
 <p><strong>Intérêt pour mon BTS :</strong> cet exemple montre qu'un équipement connecté sans mises à jour de sécurité est une porte d'entrée pour un attaquant. Il faut maintenir à jour ses systèmes et limiter leur exposition à Internet.</p>
 <p><a href="https://www.presse-citron.net/cyberattaques-nouvelle-france-maison/" target="_blank" rel="noopener" class="btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Lire l'article</a></p>
 
-<h3>2. Fuites de données d'octobre 2026 : le point de situation de l'ANSSI (REACTIV)</h3>
+<h3>4. Fuites de données d'octobre 2026 : le point de situation de l'ANSSI (REACTIV)</h3>
 <p><strong>Date :</strong> 12 novembre 2026 &nbsp;|&nbsp; <strong>Source :</strong> IT-Connect, d'après le CERT-FR</p>
 <p><strong>Résumé :</strong> le CERT-FR a publié le deuxième point de situation de l'opération REACTIV, consacré aux fuites de données du mois d'octobre 2026. Plusieurs organismes publics français (CAF, France Travail, OFB) y sont cités.</p>
 <p><strong>Intérêt pour mon BTS :</strong> ces fuites rappellent l'importance de protéger les données personnelles dans les applications que je développe (RGPD).</p>
 <p><a href="https://www.it-connect.fr/reactiv-anssi-point-situation-fuites-donnees-caf-france-travail/" target="_blank" rel="noopener" class="btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Lire l'article</a></p>
 
-<h3>3. Vulnérabilité dans OpenSSH : contournement de l'authentification</h3>
+<h3>5. Vulnérabilité dans OpenSSH : contournement de l'authentification</h3>
 <p><strong>Date :</strong> 5 novembre 2026 &nbsp;|&nbsp; <strong>Source :</strong> CERT-FR (alerte CERTFR-2026-ALE-015)</p>
 <p><strong>Résumé :</strong> OpenSSH a publié un avis de sécurité (version 10.6p2) sur une faille permettant à un attaquant de contourner l'authentification d'un service SSH. Le CERT-FR a émis une alerte à ce sujet.</p>
 <p><strong>Intérêt pour mon BTS :</strong> SSH sert à administrer les serveurs à distance. Cette alerte montre pourquoi il faut appliquer rapidement les mises à jour de sécurité.</p>
 <p><a href="https://cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-015/" target="_blank" rel="noopener" class="btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Lire l'alerte</a></p>
 
-<h3>4. Multiples vulnérabilités dans GLPI</h3>
+<h3>6. Multiples vulnérabilités dans GLPI</h3>
 <p><strong>Date :</strong> 2 novembre 2026 &nbsp;|&nbsp; <strong>Source :</strong> CERT-FR (avis CERTFR-2026-AVI-1444)</p>
 <p><strong>Résumé :</strong> le CERT-FR relaie trois bulletins de sécurité publiés par le projet GLPI, l'outil de gestion de parc informatique et de tickets d'assistance.</p>
 <p><strong>Intérêt pour mon BTS :</strong> GLPI est très utilisé dans les services informatiques des organisations. Il faut le maintenir à jour.</p>
 <p><a href="https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1444" target="_blank" rel="noopener" class="btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Lire l'avis</a></p>
 
-<h3>5. Multiples vulnérabilités dans Laravel</h3>
+<h3>7. Multiples vulnérabilités dans Laravel</h3>
 <p><strong>Date :</strong> 11 novembre 2026 &nbsp;|&nbsp; <strong>Source :</strong> CERT-FR (avis CERTFR-2026-AVI-1504)</p>
 <p><strong>Résumé :</strong> deux bulletins de sécurité ont été publiés pour le framework web Laravel, relayés par le CERT-FR.</p>
 <p><strong>Intérêt pour mon BTS :</strong> en option SISR, je dois aussi surveiller les applications hébergées sur les serveurs que j'administre. Leur sécurité dépend des mises à jour du framework et de ses dépendances.</p>
 <p><a href="https://cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1504" target="_blank" rel="noopener" class="btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Lire l'avis</a></p>
 
-<h3>6. Les systèmes numériques de santé restent « très vulnérables »</h3>
+<h3>8. Les systèmes numériques de santé restent « très vulnérables »</h3>
 <p><strong>Date :</strong> 9 octobre 2026 &nbsp;|&nbsp; <strong>Source :</strong> Acteurs Publics</p>
 <p><strong>Résumé :</strong> selon le directeur général de l'ANSSI, un rapport conjoint du CERT-FR et du CERT-Santé montre que les systèmes numériques de santé sont encore très vulnérables face aux cyberattaques.</p>
 <p><a href="https://acteurspublics.fr/articles/les-systemes-numeriques-de-sante-demeurent-tres-vulnerables-en-matiere-de-cybersecurite/" target="_blank" rel="noopener" class="btn"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Lire l'article</a></p>
